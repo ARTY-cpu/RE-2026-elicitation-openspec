@@ -56,7 +56,7 @@ When a work that left the museum is recorded as back, the system SHALL show the 
 - **AND** the conservator is told that the work has not come back yet
 
 ### Requirement: Borrower reports damage within twenty-four hours
-The system SHALL allow the borrowing institution to report damage to a work it has on loan, stating when the damage was discovered and describing it. A damage report SHALL be recorded even when it is late. The system SHALL flag a damage report as late for the registrar's office when it is made more than twenty-four hours after the damage was discovered.
+The system SHALL allow the borrowing institution to report damage that happened to a work while it was on loan, stating when the damage was discovered and describing it. The system SHALL record the date and time of the report. A damage report SHALL be recorded even when it is late. The system SHALL flag a damage report as late for the registrar's office when it is made more than twenty-four hours after the damage was discovered.
 
 #### Scenario: Damage reported within twenty-four hours
 - **GIVEN** a work on loan at the borrower

@@ -44,8 +44,8 @@ The client did not state these points. Those marked **(in spec)** are needed to 
 To confirm with Elena:
 
 1. Must the departure condition report be made a set time before the work leaves (for example, the day before), or only at some point before departure?
-2. What must a condition report contain: photographs, a standard checklist, the work's frame and packing? Does the borrower sign it or receive a copy?
-3. From when are the twenty-four hours counted: when the damage happens, when the borrower discovers it, or when the work arrives at the borrower? Does the borrower also have to make its own condition report when the work arrives?
+2. What must a condition report contain? Elena mentioned photographs (in an answer she later corrected): are photographs mandatory? A standard checklist? Does the borrower sign it or receive a copy?
+3. From when are the twenty-four hours counted: when the damage happens, when the borrower discovers it, or when the work arrives at the borrower? Is twenty-four hours realistic for distant venues (the interview assistant flagged it as possibly too short)? Elena first said the borrower writes the condition report on arrival, then corrected herself: does the borrower also make its own report when the work arrives?
 4. What happens when the borrower reports damage: does the conservator travel, must the work come back early, is the insurer informed? Does a late report have consequences for the borrower?
 5. Do the forty-eight hours start when the work is back in the museum or when the conservator has compared it with the departure report? Can a work go back on display before the comparison is made?
 6. If the return comparison finds damage that the borrower never reported, what does the museum do? Is it recorded against the borrower?
