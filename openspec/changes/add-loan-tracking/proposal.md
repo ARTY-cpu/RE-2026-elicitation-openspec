@@ -2,7 +2,7 @@
 
 ## Why
 
-Once a loan is approved, its works leave the building and are gone for months. Today, the only way to know where a work is, or whether it can be lent or hung, is to look through paper files and spreadsheets or to ask the registrar's office. Borrowers ask by email how their requests stand. Return dates are easy to miss when they live in a spreadsheet. The museum needs one place that shows where each lent work is and whether each work is available, that lets borrowers check their own loans, and that warns the registrar's office in time to prepare each return.
+Once a loan is approved, its works leave the building and are gone for months. Today, the only way to know where a work is, or whether it can be lent or hung, is to look through paper files and spreadsheets or to ask the registrar's office. Borrowers ask by email how their requests stand. Return dates are easy to miss when they live in a spreadsheet. The museum needs one place that shows where each lent work is and whether each work is available, that lets borrowers check their own loans, and that warns the registrar's office in time to prepare each return. Elena's measure of success a year from now: no more paper files and spreadsheets, faster answers to requests, and always knowing where each work is.
 
 ## What Changes
 
@@ -23,7 +23,7 @@ Once a loan is approved, its works leave the building and are gone for months. T
 
 - Reads the status, works and return date of each loan from `loan-requests`, and the new return date of an approved extension from `loan-extensions`.
 - Reads the movement record of each work: the date it left the museum and the date it was back (`condition-reports`), and the date it arrived at the borrower (used by `loan-insurance`).
-- People involved: museum staff (registrar's office, curators, conservators), who look up works; borrowing institutions, which follow their loans; and the registrar's office, which receives the reminders.
+- People involved: museum staff (the three people of the registrar's office, the four curators, the conservator and the director, who oversees everything), who look up works; borrowing institutions, which follow their loans; and the registrar's office, which receives the reminders.
 - Replaces searches through paper files and spreadsheets, and email questions from borrowers about how their loans stand.
 
 ## Assumptions
@@ -53,3 +53,4 @@ To confirm with Elena:
 6. Who in the registrar's office receives the reminder, and how: in the system, by email, or both? Should there be further reminders (for example, seven days before, or when the return date passes without the works coming back)? Is a reminder still needed if all the works are already back?
 7. Is the borrower also reminded of the return date?
 8. If an extension is approved fewer than thirty days before the new return date, should the reminder be given straight away?
+9. Elena said the system should also handle works that other institutions lend to the museum. Which of these tracking needs apply to incoming loans? (Out of scope of this change; to explore in interview 2.)
