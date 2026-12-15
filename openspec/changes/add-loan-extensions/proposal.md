@@ -9,6 +9,7 @@ Once a loan is approved, a borrowing institution sometimes needs the works longe
 - A borrower can ask to extend an approved loan by stating a new return date.
 - An extension adds up to three months to the loan's current return date.
 - A borrower can ask to extend a loan only once.
+- A borrower can ask for the extension even after the loan's return date has passed (Elena stated this several times).
 - An extension request is pending until a decision is made. While it is pending, and if it is refused, the loan keeps its current return date. Only once the extension is approved does the loan take the new return date.
 - Loans that have not been approved (pending or refused loan requests) cannot be extended.
 
@@ -41,9 +42,9 @@ These points were not stated by the client and are assumed for this proposal. Th
 To confirm with Elena:
 
 1. Elena said a loan lasts six months at most, and that a loan can be extended by up to three months. Can an extension take a loan beyond six months in total (for example a six-month loan extended to nine months)? Or must the extended loan still last six months at most?
-2. Who decides on an extension request: the head of the registrar's office alone, as for loan requests, or are the curator or the conservator consulted (the works stay away longer)?
+2. Who decides on an extension request? Elena said an extension needs "the committee" to approve it, but also that there is no committee for loans and that she alone approves them.
 3. If an extension request is refused, can the borrower ask again for the same loan, or was that its one chance?
-4. By when must the borrower ask for an extension? Is there a minimum notice before the current return date, as there is thirty days before an exhibition opening?
+4. Elena said an extension can be asked for even after the return date. Is there nevertheless a notice period before the return date (the interview assistant flagged this as possibly inconsistent)? What happens to the work while such a late request is pending?
 5. Can an extension cover only some of the works of a loan?
 6. Must a refusal state a reason? Is the borrower informed of the decision, and how?
 7. Does an extension require updated documents from the borrower (insurance cover for the new period, new loan agreement)?

@@ -7,13 +7,19 @@ Lets a borrowing institution ask to keep the works of an approved loan longer, l
 ## ADDED Requirements
 
 ### Requirement: Borrower asks to extend an approved loan
-The system SHALL allow a borrowing institution to ask to extend a loan whose request has the status "approved". The extension request SHALL state the new return date it asks for. A valid extension request SHALL be recorded as pending a decision. The system SHALL NOT record an extension request for a loan request that is pending or refused.
+The system SHALL allow a borrowing institution to ask to extend a loan whose request has the status "approved". The extension request SHALL state the new return date it asks for. A valid extension request SHALL be recorded as pending a decision. The system SHALL accept the extension request even when the loan's current return date has already passed. The system SHALL NOT record an extension request for a loan request that is pending or refused.
 
 #### Scenario: Extension of an approved loan is asked for
 - **GIVEN** an approved loan that returns on 1 June
 - **WHEN** the borrower asks to extend it until 1 July
 - **THEN** the extension request is recorded with the status "pending"
 - **AND** the extension request appears among the extension requests awaiting a decision
+
+#### Scenario: Extension asked after the return date has passed
+- **GIVEN** an approved loan that returned on 1 June according to its return date
+- **AND** today is 5 June
+- **WHEN** the borrower asks to extend it until 1 August
+- **THEN** the extension request is recorded with the status "pending"
 
 #### Scenario: Extension of a loan request that is still pending
 - **GIVEN** a loan request with the status "pending"
