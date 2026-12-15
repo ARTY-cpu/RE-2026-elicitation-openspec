@@ -48,33 +48,45 @@ The system SHALL accept an insurance certificate for a work only if it insures t
 - **THEN** the certificate is not accepted for that work
 - **AND** the borrower is told that the work must be insured for its declared value of 40,000 euros
 
-### Requirement: Works worth less than ten thousand euros travel without insurance
-The system SHALL show a work of an approved loan as able to travel without an insurance certificate when its declared value is less than ten thousand euros.
+### Requirement: Insurance covers the work from departure until its return
+The system SHALL accept an insurance certificate for a work only if its period of cover starts on or before the date the work leaves the museum and ends on or after the date the work is back in the museum.
+
+#### Scenario: Certificate covers the whole time away
+- **GIVEN** a work of an approved loan declared at 25,000 euros that leaves the museum on 1 March and returns on 1 September
+- **WHEN** the borrower sends a certificate naming the museum as beneficiary for 25,000 euros, valid from 1 March to 1 September
+- **THEN** the certificate is accepted for that work
+
+#### Scenario: Certificate covers only the exhibition
+- **GIVEN** a work of an approved loan that leaves the museum on 1 March and returns on 1 September
+- **WHEN** the borrower sends a certificate valid from 15 March to 15 August
+- **THEN** the certificate is not accepted for that work
+- **AND** the borrower is told that the cover must run from the work's departure until its return
+
+### Requirement: Works worth less than ten thousand euros need no insurance
+The system SHALL NOT require an insurance certificate for a work of an approved loan whose declared value is less than ten thousand euros.
 
 #### Scenario: Work declared below ten thousand euros
 - **GIVEN** a work of an approved loan declared at 9,500 euros
 - **AND** no insurance certificate has been sent for it
-- **WHEN** the registrar's office looks up the work on that loan
-- **THEN** the work is shown as able to travel
+- **WHEN** the registrar's office looks up the insurance of the work on that loan
+- **THEN** the work is shown as not requiring insurance
 
-### Requirement: Works worth ten thousand euros or more travel only once insured
-The system SHALL show a work of an approved loan declared at ten thousand euros or more as able to travel only once an accepted insurance certificate covers it. Until then the work SHALL be shown as unable to travel, with the reason that its insurance certificate is missing. A work with no declared value SHALL be shown as unable to travel, with the reason that its value is not declared.
-
-#### Scenario: Work declared at exactly ten thousand euros without a certificate
+#### Scenario: Work declared at exactly ten thousand euros
 - **GIVEN** a work of an approved loan declared at 10,000 euros
 - **AND** no insurance certificate has been accepted for it
-- **WHEN** the registrar's office looks up the work on that loan
-- **THEN** the work is shown as unable to travel
-- **AND** the reason given is that its insurance certificate is missing
+- **WHEN** the registrar's office looks up the insurance of the work on that loan
+- **THEN** the work is shown as requiring an insurance certificate that has not been received
 
-#### Scenario: Work declared above ten thousand euros with an accepted certificate
-- **GIVEN** a work of an approved loan declared at 25,000 euros
-- **AND** an accepted certificate insures it for 25,000 euros with the museum as beneficiary
-- **WHEN** the registrar's office looks up the work on that loan
-- **THEN** the work is shown as able to travel
+### Requirement: Insurance certificate is due one week after the work arrives
+For each work that requires insurance, the system SHALL expect the accepted insurance certificate no later than seven days after the work arrives at the borrower. When that date has passed without an accepted certificate, the system SHALL show the certificate as overdue to the registrar's office.
 
-#### Scenario: Work without a declared value
-- **GIVEN** a work of an approved loan for which no value has been declared
-- **WHEN** the registrar's office looks up the work on that loan
-- **THEN** the work is shown as unable to travel
-- **AND** the reason given is that its value is not declared
+#### Scenario: Certificate received within the week
+- **GIVEN** a work declared at 25,000 euros that arrived at the borrower on 3 March
+- **WHEN** an accepted certificate for it is recorded on 8 March
+- **THEN** the certificate is not shown as overdue
+
+#### Scenario: Certificate not received after a week
+- **GIVEN** a work declared at 25,000 euros that arrived at the borrower on 3 March
+- **AND** no accepted certificate has been recorded for it
+- **WHEN** the registrar's office looks up the loan on 11 March
+- **THEN** the certificate of that work is shown as overdue
