@@ -9,7 +9,7 @@ A lent work is most at risk while it travels. The registrar's office wants every
 - The registrar's office keeps a list of approved fine-art carriers.
 - For each approved loan, the registrar's office chooses the carrier from that list. A carrier that is not on the list cannot be chosen.
 - Each work of the loan travels in its own crate. A crate holds one work only.
-- A work whose declared value is more than one hundred thousand euros travels with a courier, who is a member of the registrar's office. Such a work cannot be recorded as leaving the museum until its courier is named.
+- A work whose declared value is more than one hundred thousand euros travels with a courier, who is a member of the registrar's office (usually Elena herself) and takes decisions during the transport. Such a work cannot be recorded as leaving the museum until its courier is named.
 
 ## Capabilities
 
@@ -52,4 +52,5 @@ To confirm with Elena:
 4. Does each work above one hundred thousand euros need its own courier, or can one courier accompany several works of the same loan? Does the courier also travel with the works on the way back?
 5. If the borrower has not yet declared the value of a work, does it travel with a courier or not? Should the threshold use another value, for example the museum's own valuation?
 6. Is the courier always from the registrar's office, or can a conservator or curator act as courier? Who pays the courier's travel?
-7. Are there other transport rules, for example climate-controlled trucks, two drivers, or no stops overnight?
+7. Elena said the carrier monitors the temperature and humidity of the crate during the trip. Must these readings be recorded in the system, and are there limits that trigger an alert?
+8. Are there other transport rules, for example climate-controlled trucks, two drivers, or no stops overnight?
