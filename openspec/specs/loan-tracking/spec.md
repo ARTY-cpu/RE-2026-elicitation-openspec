@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change add-loan-tracking. Update Purpose after archive.
+Shows museum staff where each work of the collection is and whether it is available, lets borrowing institutions follow the status of their own loans, and reminds the registrar's office thirty days before each return date.
 
 ## Requirements
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change add-loan-transport. Update Purpose after archive.
+Records how the works of an approved loan travel: the carrier chosen from the museum's list of approved fine-art carriers, the crate of each work, and the courier of the registrar's office who accompanies works worth more than one hundred thousand euros.
 
 ## Requirements
 
