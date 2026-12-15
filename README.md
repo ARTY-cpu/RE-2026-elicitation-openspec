@@ -44,7 +44,7 @@ Session 1 takes place on **Tuesday 15th, from 16:00 to 20:00**. The website is o
 
 7. Elena is a Llama 3.2 3B model. It is a small model due to limited laboratory resources.
 
-   - Please be patient. Responses usually take around 20 seconds, and sometimes up to 40.
+   - Please be patient. Responses usually take between 20 and 40 seconds, and sometimes up to 60.
   
    - Elena can make mistakes. To alleviate that problem, you have an assistant (also AI) on the right side of the screen. It may comment on what Elena says. A comment appears in that panel as a yellow card labelled *Warning*. It is one or two short sentences that point out something Elena said that seems doubtful or inconsistent.
 
