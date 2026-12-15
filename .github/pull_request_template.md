@@ -1,0 +1,2 @@
+- Session ID (from the interview page):
+- Coding agent and model you used (e.g. Claude Code with Sonnet, Copilot with GPT, Cursor...):
