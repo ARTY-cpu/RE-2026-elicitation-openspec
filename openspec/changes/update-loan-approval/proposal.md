@@ -40,6 +40,7 @@ The client did not state these points. They are assumed for this proposal and ke
 - The director's approval depends on the insured values set by the curator at the moment the request is approved. A work without an insured value yet does not count as more than one hundred thousand euros (Open Question 4).
 - When the committee refuses a request, the request is refused, whatever the value of its works; the director's approval is not needed.
 - A late request is flagged for the loans committee, which takes the place of the head of the registrar's office in deciding whether the exhibition can be prepared in time.
+- In interview 2 Elena alternated between her interview-1 statements ("every loan is approved by the head of the registrar's office", "at least thirty days before the opening") and new ones. Each time the contradiction was pointed out to her, she corrected herself explicitly: "the loans committee has to approve a loan before it goes ahead. They meet once a month", and "the request has to be here at least ninety days before the opening". She also stated three times, unprompted, that "works worth more than one hundred thousand euros also need the director's approval, as well as the committee's". The specs follow these corrections.
 - "At least ninety days before the opening" includes the ninetieth day: a request that arrives exactly ninety days before the opening is not late.
 
 ## Open Questions
@@ -52,4 +53,4 @@ To confirm with Elena:
 4. Must the curator set the insured value of every work before the committee and the director decide? What happens if a value set after approval is more than one hundred thousand euros?
 5. Is a late request (less than ninety days) still reviewed, or should the committee refuse it? Is there a minimum below which the museum does not accept the request at all?
 6. Is the borrower told the reason when a request is refused, and told when a request waits for the director's approval?
-7. Who decides on an extension request: the loans committee, the director, or the head of the registrar's office?
+7. Does the director's approval also apply to the extension of a loan that includes a work insured for more than one hundred thousand euros?
