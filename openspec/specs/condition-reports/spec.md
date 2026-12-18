@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Records the condition of each lent work before it leaves the museum and compares it with that record when the work returns. It also records the damage the borrower reports while the work is away, and keeps a returned work off display during its rest period.
+Records the condition of each lent work before it leaves the museum and compares it with that record when the work returns. It also records the damage the borrower reports while the work is away and its restoration by the museum's conservator, payable by the borrower's insurer, and keeps a returned work off display during its rest period.
 
 ## Requirements
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Lets borrowing institutions ask the Riverside Regional Museum to lend works of its collection, enforces the museum's lending rules on those requests, and lets the head of the registrar's office approve or refuse each one.
+Lets borrowing institutions ask the Riverside Regional Museum to lend works of its collection, enforces the museum's lending rules on those requests, and lets the loans committee approve or refuse each one, with the director's approval also needed for a work insured for more than one hundred thousand euros.
 
 ## Requirements
 

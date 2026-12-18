@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Lets a borrowing institution ask to keep the works of an approved loan longer, limits such requests to one per loan and three months at most, and changes the loan's return date only once the extension is approved.
+Lets a borrowing institution ask to keep the works of an approved loan longer, limits such requests to one per loan, three months at most and at least thirty days before the return date, and changes the loan's return date only once the loans committee approves the extension.
 
 ## Requirements
 

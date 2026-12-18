@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change add-late-return-fees. Update Purpose after archive.
+Charges the borrowing institution a late fee of one hundred euros for each day a work of a loan comes back after the loan's return date, and shows those fees to the registrar's office.
 
 ## Requirements
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Records how the works of an approved loan travel: the carrier chosen from the museum's list of approved fine-art carriers, the crate of each work, and the courier of the registrar's office who accompanies works worth more than one hundred thousand euros.
+Records how the works of an approved loan travel: the carrier chosen from the museum's list of approved fine-art carriers, the crate of each work, custom-made with climate control for works insured for more than twenty thousand euros, and the courier of the registrar's office who accompanies works insured for more than one hundred thousand euros.
 
 ## Requirements
 

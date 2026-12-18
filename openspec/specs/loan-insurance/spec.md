@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Records the value the borrower declares for each lent work and the insurance certificates it sends for those works. It also shows, for each work of an approved loan, whether the work can travel as far as insurance is concerned.
+Records the insured value the curator in charge of the collection sets for each lent work and the insurance certificates the borrower sends for those works, each from a policy for that loan and due thirty days before the work ships. It also shows, for each work of an approved loan, whether the work can travel as far as insurance is concerned.
 
 ## Requirements
 
