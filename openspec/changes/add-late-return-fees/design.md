@@ -7,7 +7,7 @@ Greenfield: the repository holds no code yet. `loan-tracking` records, for each 
 ## Goals / Non-Goals
 
 **Goals:**
-- The fee is fixed at the moment the last work of the loan is recorded as back, and does not change afterwards.
+- The fee of a work is fixed at the moment that work is recorded as back, and does not change afterwards.
 - The daily amount is defined once, next to the other limits of the system.
 
 **Non-Goals:**
@@ -18,10 +18,10 @@ Greenfield: the repository holds no code yet. `loan-tracking` records, for each 
 
 ## Decisions
 
-### The fee is charged when the last work of the loan is recorded as back
-Recording a work as back (`loan-tracking`) gets one follow-up step: if every work of the loan is now back, compute `days = (date of the last work back) - (loan's current return date)` in calendar days. If `days > 0`, record a late fee on the loan with the borrowing institution, the days of delay and `days × 100` euros. Recording a work back is never refused because of the fee.
+### The fee is charged per work, when that work is recorded as back
+Recording a work as back (`loan-tracking`) gets one follow-up step: compute `days = (date the work is back) - (loan's current return date)` in calendar days. If `days > 0`, record a late fee for that work on the loan with the borrowing institution, the days of delay and `days × 100` euros. The loan's late fee is the sum of its works' fees. Recording a work back is never refused because of the fee.
 - *Alternative*: compute the fee on the fly every time the loan is looked up. Rejected: an extension or a corrected return date entered later would silently change a fee already charged to the borrower.
-- *Alternative*: one fee per work. Rejected for now: the client spoke of the works of a loan and a fee per day (proposal.md - Assumptions, Open Question 1). Switching to per work only changes the multiplication and the per-work dates read.
+- *Alternative*: one fee per loan, counted to the last work back. Rejected: the client said "If a work comes back late, we charge one hundred euros per day" (proposal.md - Assumptions, Open Question 1).
 
 ### Dates are calendar dates
 The return date and the date back are compared as calendar dates, ignoring the time of day, so works back at any time on the return date are on time. The rest period of `condition-reports` keeps using the date and time back.
@@ -33,7 +33,7 @@ The return date and the date back are compared as calendar dates, ignoring the t
 
 - [A work is recorded as back with a wrong date] → The fee is wrong too. The registrar's office corrects the date; correcting a date back recomputes the fee of that loan. This is the only case where a charged fee changes.
 - [A late extension decision] → An extension approved after the works are back does not change the fee, because the loan is closed. Extensions cannot be asked for after the return date anyway (`loan-extensions`).
-- [A loan whose works never all come back] → No fee is charged. The thirty-day reminder of `loan-tracking` is the only signal until Open Question 4 is answered.
+- [A work that never comes back] → No fee is charged for it. The thirty-day reminder of `loan-tracking` is the only signal until Open Question 4 is answered.
 
 ## Migration Plan
 

@@ -1,11 +1,7 @@
-## Purpose
-
-Charges the borrowing institution a late fee of one hundred euros for each day of delay when the works of a loan come back to the museum after the loan's return date.
-
 ## ADDED Requirements
 
 ### Requirement: Borrower is charged one hundred euros for each day of delay
-When all the works of a loan are recorded as back in the museum after the loan's return date, the system SHALL charge the borrowing institution a late fee of one hundred euros for each day of delay. The days of delay SHALL be counted from the loan's return date to the day the last work of the loan is recorded as back. The fee SHALL be charged once per loan, whatever the number of works.
+When a work of a loan is recorded as back in the museum after the loan's return date, the system SHALL charge the borrowing institution a late fee of one hundred euros for each day of delay of that work. The days of delay SHALL be counted from the loan's return date to the day the work is recorded as back. A loan whose works come back late SHALL be charged the sum of the late fees of its late works.
 
 #### Scenario: Works come back one day late
 - **GIVEN** an approved loan to the City Art Museum that returns on 1 September
@@ -20,13 +16,14 @@ When all the works of a loan are recorded as back in the museum after the loan's
 #### Scenario: Loan of several works comes back late
 - **GIVEN** an approved loan to the City Art Museum of works 2024.017, 2024.018 and 2024.019 that returns on 1 September
 - **WHEN** the three works are recorded as back in the museum on 3 September
-- **THEN** the City Art Museum is charged a late fee of 200 euros for 2 days of delay
+- **THEN** the City Art Museum is charged a late fee of 200 euros for each of the three works, 600 euros in all
 
 #### Scenario: Works of a loan come back on different days
 - **GIVEN** an approved loan of works 2024.017 and 2024.018 that returns on 1 September
 - **AND** work 2024.017 was recorded as back on 1 September
 - **WHEN** work 2024.018 is recorded as back on 4 September
-- **THEN** the borrower is charged a late fee of 300 euros for 3 days of delay
+- **THEN** the borrower is charged a late fee of 300 euros for work 2024.018, 3 days late
+- **AND** no late fee for work 2024.017
 
 ### Requirement: No late fee when the works come back on time
 The system SHALL NOT charge a late fee for a loan whose works are all recorded as back in the museum on or before the loan's return date.
@@ -63,10 +60,10 @@ The system SHALL count the days of delay from the loan's return date as it stand
 - **THEN** the borrower is charged a late fee of 500 euros for 5 days of delay
 
 ### Requirement: Registrar's office sees the late fee of a loan
-The system SHALL show the registrar's office, for each loan charged a late fee, the borrowing institution charged, the days of delay and the amount of the late fee in euros.
+The system SHALL show the registrar's office, for each loan charged a late fee, the borrowing institution charged, the days of delay of each late work, and the amount of the late fee in euros.
 
 #### Scenario: Registrar's office looks up a late loan
 - **GIVEN** an approved loan to the City Art Museum that returned on 1 September
-- **AND** its works were recorded as back in the museum on 4 September
+- **AND** its only work, 2024.017, was recorded as back in the museum on 4 September
 - **WHEN** the registrar's office looks up the loan
-- **THEN** it sees a late fee of 300 euros for 3 days of delay charged to the City Art Museum
+- **THEN** it sees a late fee of 300 euros charged to the City Art Museum, for work 2024.017, 3 days late
