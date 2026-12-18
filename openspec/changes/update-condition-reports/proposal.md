@@ -37,6 +37,8 @@ The client did not state these points. They are assumed for this proposal and ke
 - One damaged work on a loan may need more than one restoration; each is recorded with its own cost.
 - Where the restoration takes place (at the museum after the work returns, or at the borrower) is not decided by the system.
 
+- In interview 2 Elena first repeated that "the borrower writes the condition report with photographs when the work arrives", then corrected herself when asked: "Our conservator writes a condition report with photographs before every shipment." She also first said that "whoever the borrower chooses does the restoration", then corrected: "Our conservator does the restoration of any damage, and the borrower's insurer pays for it." The specs follow these corrections.
+
 ## Open Questions
 
 To confirm with Elena:
@@ -48,3 +50,4 @@ To confirm with Elena:
 5. What if the insurer does not pay, or pays less than the cost? Does the borrower then pay the difference, and does the registrar's office follow the payment?
 6. Can the museum ask an outside restorer when the conservator cannot restore the work (for example a specialist material)? Who chooses?
 7. Does the conservator's estimate need the insurer's agreement before the restoration starts?
+8. Elena said the conservator writes a report "before every shipment". Does that include the return trip, so that a report is also made (by the museum's courier or the borrower) before the work leaves the borrower?
