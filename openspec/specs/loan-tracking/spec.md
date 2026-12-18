@@ -66,7 +66,7 @@ The system SHALL allow a borrowing institution to see each of its loan requests 
 - **AND** it sees the loan returning on 1 September with the status "approved"
 
 #### Scenario: Borrower sees a refused request
-- **GIVEN** the City Art Museum has a loan request that the head of the registrar's office refused
+- **GIVEN** the City Art Museum has a loan request that the loans committee refused
 - **WHEN** the City Art Museum looks at its loans
 - **THEN** it sees that request with the status "refused"
 
