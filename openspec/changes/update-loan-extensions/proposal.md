@@ -40,6 +40,8 @@ The client did not state these points. They are assumed for this proposal and ke
 - The loans committee's decision on an extension is recorded as one decision of the committee, as for loan requests, not as votes of its members.
 - The director's approval required for loan requests that include a work insured for more than one hundred thousand euros does not apply to extensions (Open Question 2).
 
+- In interview 2 Elena repeated several times the interview-1 sentence "you can ask for it even after the return date". When the contradiction was pointed out, she corrected herself twice without it ("Loans can be extended once, for up to three months, as long as the committee approves"), and to a direct question she answered: "The latest you can ask for an extension is at least thirty days before the return date." The spec follows that answer.
+
 ## Open Questions
 
 To confirm with Elena:
@@ -49,3 +51,4 @@ To confirm with Elena:
 3. Is the borrower told the reason when an extension is refused?
 4. What happens to extension requests already recorded less than thirty days before, or after, the return date under the old rule: does the committee still decide on them, or are they cancelled?
 5. Can the museum make an exception and accept an extension asked for less than thirty days before the return date, for example when the borrower's exhibition is extended at short notice?
+6. Can an extension take a loan beyond six months in total (for example six months extended to nine)? Elena was asked this in interview 2 but only repeated that a loan can be extended once, for up to three months.
