@@ -37,10 +37,13 @@ The client did not state these points. They are assumed for this proposal and ke
 - The system records no temperature or humidity values, ranges or readings for the crate.
 - The rule applies to the outbound trip from the museum. The return trip is Open Question 4.
 
+- **The threshold is uncertain.** In interview 2 Elena first said "custom crates with climate control are only for works worth more than two hundred thousand euros". When asked what kind of crate the other works travel in, she corrected herself explicitly: "Sorry, let me be clear about that. If a work is worth more than twenty thousand euros, it travels in a custom crate with climate control." She then repeated "two hundred thousand" twice, and did not answer when the two figures were put to her. The spec follows her explicit correction (twenty thousand euros), as for her other corrections in interview 2, and the threshold is the first point to confirm (Open Question 0).
+
 ## Open Questions
 
 To confirm with Elena:
 
+0. Which threshold is right for a custom climate-controlled crate: more than twenty thousand euros, or more than two hundred thousand euros?
 1. Is "insured for more than twenty thousand euros" the insured value the curator sets? Or is it the amount on the borrower's certificate, which may be higher?
 2. Must a work above twenty thousand euros have its custom climate-controlled crate recorded before it can leave the museum?
 3. What temperature and humidity must the crate keep, and must the system record them or the carrier's readings during the trip?

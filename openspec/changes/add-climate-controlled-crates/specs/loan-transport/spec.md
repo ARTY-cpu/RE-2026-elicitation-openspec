@@ -33,7 +33,7 @@ When the registrar's office records the crate of a work of an approved loan, the
 - **WHEN** the registrar's office records that the work has left the museum on 1 March
 - **THEN** the work is recorded as having left the museum on 1 March
 
-#### Scenario: Work declared at exactly twenty thousand euros
+#### Scenario: Work insured at exactly twenty thousand euros
 - **GIVEN** an approved loan that includes the work with inventory number 2024.018, with an insured value of 20,000 euros and a departure condition report on file
 - **WHEN** the registrar's office records that work 2024.018 travels in crate C-13, a standard crate without climate control
 - **AND** the registrar's office records that the work has left the museum on 1 March
