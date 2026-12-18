@@ -1,7 +1,7 @@
 ## ADDED Requirements
 
 ### Requirement: Curator in charge of the collection sets the insured value of each lent work
-The system SHALL allow the curator in charge of the collection to set an insured value in euros for each work of a loan whose request has the status "approved". The system SHALL NOT record an insured value set by the borrower. The system SHALL NOT record an insured value for a work of a loan request that is pending or refused.
+The system SHALL allow the curator in charge of the collection to set an insured value in euros for each work of a loan request whose status is "pending" or "approved". The system SHALL NOT record an insured value set by the borrower. The system SHALL NOT record an insured value for a work of a loan request that is refused.
 
 #### Scenario: Curator sets the insured value of a work of an approved loan
 - **GIVEN** an approved loan that includes the work with inventory number 2024.017
@@ -14,11 +14,16 @@ The system SHALL allow the curator in charge of the collection to set an insured
 - **THEN** the value is not recorded
 - **AND** the borrower is told that the insured value is set by the curator in charge of the collection
 
-#### Scenario: Value is set for a work of a pending loan request
-- **GIVEN** a loan request with the status "pending"
+#### Scenario: Curator sets the insured value of a work of a pending loan request
+- **GIVEN** a loan request with the status "pending" that includes the work with inventory number 2024.017
+- **WHEN** the curator in charge of the collection sets the insured value of that work at 150,000 euros
+- **THEN** the insured value of work 2024.017 for that request is 150,000 euros
+
+#### Scenario: Value is set for a work of a refused loan request
+- **GIVEN** a loan request with the status "refused"
 - **WHEN** the curator in charge of the collection tries to set the insured value of one of its works
 - **THEN** the insured value is not recorded
-- **AND** the curator is told that insured values are set only for the works of an approved loan
+- **AND** the curator is told that insured values are not set for the works of a refused request
 
 ### Requirement: Each loan has its own insurance policy
 The system SHALL accept an insurance certificate for the works of a loan only if it is issued under a policy taken out for that loan. A certificate issued under an annual policy SHALL NOT be accepted, and the borrower SHALL be told that each loan must be insured by its own policy.
@@ -117,7 +122,7 @@ The system SHALL NOT require an insurance certificate for a work of an approved 
 
 ### Requirement: Borrower declares the value of each lent work
 **Reason**: Interview 2: the curator in charge of the collection sets the insured value of each lent work, not the borrower.
-**Migration**: Replaced by "Curator in charge of the collection sets the insured value of each lent work". Values declared by borrowers are discarded; the curator sets the insured value of each work of approved loans that have not shipped.
+**Migration**: Replaced by "Curator in charge of the collection sets the insured value of each lent work". Values declared by borrowers are discarded; the curator sets the insured value of each work of pending requests and of approved loans that have not shipped.
 
 ### Requirement: Insurance certificate is due one week after the work arrives
 **Reason**: Interview 2: the certificate must arrive at least thirty days before the work ships, not one week after it arrives.

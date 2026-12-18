@@ -6,7 +6,7 @@ In interview 1 the specification recorded that the borrower declares the value o
 
 ## What Changes
 
-- **BREAKING** The curator in charge of the collection sets the insured value of each work of an approved loan. The borrower no longer declares a value.
+- **BREAKING** The curator in charge of the collection sets the insured value of each work of a pending or approved loan request. The borrower no longer declares a value.
 - The "declared value" becomes the "insured value" in the `loan-insurance` requirements, and in the courier rule of `loan-transport`, which depends on it. The thresholds (ten thousand euros for insurance, one hundred thousand euros for a courier) are unchanged.
 - **New rule**: each loan is insured by its own policy. A certificate issued under an annual policy is not accepted.
 - **BREAKING** The insurance certificate is due at least thirty days before the work ships, instead of seven days after the work arrives at the borrower. When that date passes without an accepted certificate, the registrar's office sees the certificate as overdue.
@@ -34,11 +34,13 @@ In interview 1 the specification recorded that the borrower declares the value o
 The client did not state these points. They are assumed for this proposal and kept out of the specs where possible.
 
 - "The curator in charge of the collection" is one curator responsible for the collection the work belongs to. The system does not check which collection a curator is in charge of; any curator may set the value (see Open Question 3).
-- The insured value is set per work of an approved loan, in euros, as the declared value was before. Setting it again replaces the earlier value.
+- The insured value can be set while the request is pending, because the director's approval of works worth more than one hundred thousand euros (stated in interview 2, see `update-loan-approval`) needs the value before the decision. It is set per work, in euros, as the declared value was before. Setting it again replaces the earlier value.
 - "Ships" means the date the work is planned to leave the museum. The registrar's office records that planned shipping date for each work of an approved loan. The deadline is thirty days before it: a certificate accepted on that day is on time.
 - A certificate is "from an annual policy" when the policy it is issued under covers the borrower's loans over a period, instead of this loan only. The certificate states which kind of policy it comes from.
 - A certificate received after the deadline is still accepted if it satisfies the rules; it is only shown as overdue until then. Whether the work may ship without it is not decided (Open Question 2).
 - One certificate may still cover several works of the same loan, since they are under the same loan policy.
+
+- In interview 2 Elena kept repeating her interview-1 statements ("the borrower tells us the value", "the certificate arrives within a week after the work arrives"), but each time the contradiction was pointed out to her she corrected herself explicitly: "it's the curator in charge of the collection who sets it" and "the borrower has to send us the insurance certificate at least thirty days before the work ships". The specs follow her explicit corrections.
 
 ## Open Questions
 
@@ -51,3 +53,4 @@ To confirm with Elena:
 5. Can the borrower see the insured value, so it can buy a policy for that amount? When is the borrower told the value?
 6. When an extension is approved, must the borrower send a new certificate from the same loan policy covering the new return date?
 7. How does the registrar's office tell a loan policy from an annual policy on a certificate? Is there wording the certificate must contain?
+8. Who pays for the loan's policy? Elena once said the borrower "only pays our handling fee; we cover the insurance and the transport", then corrected herself only to say that each loan has its own policy. Does the borrower take out and pay for the policy, and is there a handling fee?
